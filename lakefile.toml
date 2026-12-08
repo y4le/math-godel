@@ -1,0 +1,22 @@
+name = "godel"
+defaultTargets = ["Godel", "Demo", "Recursion", "Tower", "Rosser"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "Godel"
+
+[[lean_lib]]
+name = "Demo"
+
+[[lean_exe]]
+name = "demo"
+root = "Main"
+
+[[lean_lib]]
+name = "Recursion"
+
+[[lean_lib]]
+name = "Tower"
+
+[[lean_lib]]
+name = "Rosser"
